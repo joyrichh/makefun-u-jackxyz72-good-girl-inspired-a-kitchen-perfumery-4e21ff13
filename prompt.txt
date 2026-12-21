@@ -1,0 +1,27 @@
+Build this Make.Fun entry in the current directory (entry/). Read ../spec.md first.
+
+Competition: u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13
+"Good Girl, Inspired: A Kitchen Perfumery Recipe"
+Program (main.py, Python stdlib only) writes ONE DIY inspired-by perfume recipe text, 1-1000 characters, to /output/entry.txt (respect MAKEFUN_OUTPUT_DIR env var if set, else /output). Deterministic, no network.
+
+Judge criteria in order:
+1. Only the public Good Girl notes: almond, coffee, tuberose, jasmine sambac, tonka bean, cacao, vanilla. No invented scent notes.
+2. Note accuracy: believable strength per note — bright floral heart (tuberose/jasmine sambac), coffee+cacao middle, sweet almond/tonka/vanilla base.
+3. Sensible grams: every ingredient weighed in grams, proportionate, sums to a workable batch weighable on a kitchen scale. State total batch and concentration.
+4. Safe beginner steps: clear mixing order, maceration, stated curing time, patch-test safety, nothing a beginner would get wrong/hurt by (supplier/IFRA max-use caution without inventing numeric limits, flammable alcohol away from flame, eyes, discontinue if irritation, never apply undiluted concentrate).
+5. Clarity: plain, compact, no jargon/vague measures. Warm kitchen tone welcome. Length for its own sake does not count, but use the space for completeness: aim 900-990 characters including newlines.
+
+Winning edge: a precise small-batch formula whose grams visibly sum correctly, note pyramid mapped to the 7 notes only, realistic maceration/curing timeline, explicit safety — zero filler. Perfumer's alcohol/ethanol as carrier is not a scent note; label it as carrier so the judge does not read it as an invented note. Specify the form of each note ingredient (e.g. fragrance oil/absolute/extract suitable for perfumery) briefly if space allows, and warn to follow each supplier's max-use rate. Do not claim brand affiliation; say inspired-by, not the original.
+
+Deliverables in entry/:
+- main.py writing the recipe exactly, with a character-count assertion <=1000 in code or verified by running it
+- README.md with exactly these 3 badges at top (competition/rank/reward) linking https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13 :
+  [![make.fun competition](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+  [![make.fun rank](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/joyrichh/makefun-u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/rank.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+  [![make.fun reward](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/joyrichh/makefun-u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/reward.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+  README quotes the full recipe, run instructions, license note.
+- LICENSE: MIT with SPDX-License-Identifier: MIT line, copyright joyrichh 2026.
+- prompt.txt already exists — keep it unchanged.
+- .gitignore for __pycache__ if useful.
+Git init + initial commit in entry/ (git config user joyrichh if needed locally).
+Run main.py to a temp output dir, print the recipe and exact character count, verify all 7 notes + grams + steps + curing + patch test present. Iterate until perfect, no placeholders.
